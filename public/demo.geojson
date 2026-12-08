@@ -1,0 +1,61 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "urn:example:record:position",
+      "properties": {
+        "name": "Crane pad",
+        "kind": "position",
+        "record": "urn:example:record:position",
+        "sourceCrs": "http://www.opengis.net/def/crs/EPSG/0/32618",
+        "revision": "r2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.00004731279739,
+          40.65088354192012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "urn:example:record:staging-area",
+      "properties": {
+        "name": "Staging area",
+        "kind": "workspace",
+        "record": "urn:example:record:staging-area",
+        "sourceCrs": "http://www.opengis.net/def/crs/EPSG/0/32618",
+        "revision": "r2"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -75.00011828194576,
+              40.650856515511
+            ],
+            [
+              -74.99988171805425,
+              40.650856515511
+            ],
+            [
+              -74.99988171773612,
+              40.65103669123014
+            ],
+            [
+              -75.0001182822639,
+              40.65103669123014
+            ],
+            [
+              -75.00011828194576,
+              40.650856515511
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

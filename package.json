@@ -1,0 +1,10 @@
+{
+  "name": "@open-orbit/viewer",
+  "private": true,
+  "version": "0.2.0-draft.1",
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {"prepare:assets": "node tools/cesium-assets.mjs", "dev": "npm run prepare:assets && vite --host 127.0.0.1", "build": "npm run prepare:assets && vite build", "test": "node --test tests/*.test.mjs"},
+  "dependencies": {"cesium": "1.148.1"},
+  "devDependencies": {"vite": "6.4.6"}
+}

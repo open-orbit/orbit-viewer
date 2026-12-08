@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "status": "experimental",
+  "repository": "https://github.com/open-orbit/orbit-viewer",
+  "specificationSource": "https://github.com/open-orbit/orbit/tree/dce4ec5c5df409b11f987a24daaa9f5f34fa69cb",
+  "supportedSpecificationVersions": [
+    "0.2.0-draft.1"
+  ],
+  "resources": [
+    "src/layer.js",
+    "public/demo.geojson"
+  ],
+  "entryPoints": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "readingList": "llms.txt"
+  },
+  "validationCommand": "npm test && npm run build",
+  "capabilities": [
+    "Cesium point and polygon layers",
+    "local RFC 7946 file selection",
+    "source CRS and revision inspection"
+  ]
+}

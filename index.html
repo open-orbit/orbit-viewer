@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1719">
+  <title>Site Viewer · Open ORBIT</title>
+</head>
+<body>
+  <header class="top"><a href="https://github.com/open-orbit/orbit" class="brand">OPEN ORBIT</a><span>Site viewer</span><span id="revision" class="revision">Loading</span></header>
+  <main class="app">
+    <aside class="side" aria-label="Site controls">
+      <h1>Staging site</h1>
+      <label class="load-control">Open GeoJSON<input id="load" type="file" accept=".geojson,.json,application/geo+json,application/json"></label>
+      <section>
+        <h2>Layers</h2>
+        <label class="toggle"><span><i class="swatch point"></i>Asset locations</span><input type="checkbox" id="positions" checked></label>
+        <label class="toggle"><span><i class="swatch area"></i>Workspaces</span><input type="checkbox" id="workspaces" checked></label>
+      </section>
+      <section>
+        <h2>Records</h2>
+        <ul id="records"></ul>
+      </section>
+      <section id="detail" class="details" aria-live="polite" hidden>
+        <h2 id="record-name">Record</h2>
+        <dl><dt>Record ID</dt><dd id="record-id"></dd><dt>Source CRS</dt><dd id="record-crs"></dd><dt id="coordinate-label">Map coordinates</dt><dd id="record-position"></dd></dl>
+      </section>
+    </aside>
+    <section class="map" aria-label="Cesium site map"><div id="globe"></div><button id="fit" type="button">Fit site</button><p id="status" role="status">Loading the bundled demonstration layer…</p></section>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
